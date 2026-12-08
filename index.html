@@ -1616,7 +1616,7 @@ function markKing(){
 }
 function show(s){
     cells().forEach((c,i)=>{c.className=s[i][0];c.innerHTML=s[i][1];});
-    reskin();markKing();
+    reskin();
 }
 
 // ---- move review ----
@@ -1681,7 +1681,7 @@ function banner(){
 function checkResult(){
     const b=list.querySelector('b'),r=b?b.textContent:'';
     if(r==='1-0'||r==='0-1'){
-        if(!fired){fired=true;winner=r==='1-0'?'w':'b';markKing();confetti();banner();}
+        if(!fired){fired=true;winner=r==='1-0'?'w':'b';confetti();banner();}
     }else{fired=false;winner=null;}
 }
 

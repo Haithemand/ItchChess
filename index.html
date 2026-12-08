@@ -1200,7 +1200,7 @@ body{
     <script>
         function chessbuild(parent){
     let p = parent
-    let black = false
+    let black = true
     let alphabet = "ABCDEFGH"
     for(let i = 0;i < 8;i++){
         let rowc = ``
@@ -1247,7 +1247,7 @@ function enterFullscreen() {
 
 
 document.body.addEventListener("click", enterFullscreen, {
-    once: true
+    once: false
 });
 //////////////////////////////////////////////////////////
 let themes = [
